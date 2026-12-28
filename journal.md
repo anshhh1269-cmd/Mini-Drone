@@ -42,13 +42,9 @@ okay so this session was given to easyeda's schematic; although I won't be using
 ## Dec 24, 2026 | Initial Mini Drone 3D CAD & Layout | 1.87h
 okay so today was the first day to start a mini drone but has a lot of the qualities that a big drone has; i have completed its CAD tdy itself because it was quite small and the mainthing in this drone is the electronics and the assembly which I might make out of carboard instead of a 3d printed one to save money; i also imported the correct parts from GRABCAD which plays a big role to see if everything fits and everything did at one go..pretty happy but it's quite simple but I wnant to make this drone simple and easy to make and produce and might add some sensor upgrades :)
 
-* **Lapse (Dec 25, 2026):** https://lapse.hackclub.com/timelapse/GcqHRy55JknP
+* **Timelapse:** [Watch Lapse](https://lapse.hackclub.com/timelapse/GcqHRy55JknP)
+* **Note:** Did around 35 mins of deciding the layout and the import which isn't in the lapse.
 
 
 <img width="1128" height="792" alt="image" src="https://github.com/user-attachments/assets/bf9f6a9f-4073-495d-b0af-463df60c16f7" />
 <img width="1505" height="895" alt="image" src="https://github.com/user-attachments/assets/3a3a4739-efa6-47a7-a6e0-9cfebaf11792" />
-
-
-
-* **Timelapse:** [Watch Lapse](https://lapse.hackclub.com/timelapse/GcqHRy55JknP)
-* **Note:** Did around 35 mins of deciding the layout and the import which isn't in the lapse.
